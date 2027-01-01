@@ -1,12 +1,14 @@
-
 {
   "name": "pantas-ai-backend",
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
-    "openai": "^6.0.0",
+    "@vercel/blob": "^2.4.0",
     "formidable": "^3.5.4",
-    "@vercel/blob": "^2.0.0"
+    "openai": "^6.0.0"
   }
 }
